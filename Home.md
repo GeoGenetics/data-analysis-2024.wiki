@@ -1,4 +1,4 @@
-Welcome to the Wiki page for the "Fundamentals on data analysis" – an immersive ...
+Welcome to the Wiki page for the "Fundamentals on data analysis"
 
 Simply click on the respective day to access its content:
 
