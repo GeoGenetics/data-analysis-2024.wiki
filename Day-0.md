@@ -21,7 +21,7 @@ After signing in, you will be directed to your Coder dashboard, where you can ma
 
 ### Connect to a Workspace
 
-Click on the workspace with the name **aegenomics** to access its details, including name, description, and status.
+Click on the workspace with the name **data** to access its details, including name, description, and status.
 
 <p align="center">
    <img src="images/day0-3.png" width="100%" height="50%">
@@ -120,7 +120,7 @@ This guide should help you get started with your Coder workspace for the course.
 
 During the course we will use two main folders:
 
-- **~/course/data**: This folder is read-only and contains all the necessary data for the course, including the reference genomes, fastq data, and other files.
+- **~/course/data**: This folder is read-only and contains all the necessary data for the course.
 - **~/course/wdir**: This folder is writable and would be the directory that you should use during the course as the contents are permanent across sessions.
 
 ### Conda environments
