@@ -16,7 +16,7 @@ Start by visiting the URL provided by the course organizers. You'll need to sign
 After signing in, you will be directed to your Coder dashboard, where you can manage your workspaces.
 
 <p align="center">
-   <img src="images/day0-2.png" width="50%" height="50%">
+   <img src="images/day0-2.png" width="100%" height="50%">
 </p>
 
 ### Connect to a Workspace
