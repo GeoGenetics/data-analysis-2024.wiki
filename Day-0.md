@@ -125,7 +125,7 @@ During the course we will use two main folders:
 
 ### Conda environments
 
-All the programs and packages that we will use during the course are installed in conda environments. You can activate the environments by running the following command in the terminal:
+All the programs and packages that we will use during the course are installed in conda environments. By default, the `r` environments is activated. You can activate the environments by running the following command in the terminal:
 
 ```bash
 conda activate day1
