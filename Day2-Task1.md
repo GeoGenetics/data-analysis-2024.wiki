@@ -1,7 +1,7 @@
 ## Writing a Simple Snakemake Workflow.
 
-> **Source**: https://github.com/GeoGenetics/data-analysis-2024/reproducible-data-analysis/tree/main/day2/task1  
-> **Data**: https://github.com/GeoGenetics/data-analysis-2024/reproducible-data-analysis/tree/main/day2/task/data  
+> **Source**: https://github.com/GeoGenetics/data-analysis-2024/tree/main/reproducible-data-analysis/tree/main/day2/task1  
+> **Data**: https://github.com/GeoGenetics/data-analysis-2024/tree/main/reproducible-data-analysis/tree/main/day2/task/data  
 > **Environment**: snakemake
 
 

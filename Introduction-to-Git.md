@@ -217,7 +217,7 @@ Let's clone the course repository where we will find all the scripts, workflows 
 
 ```
 cd
-git clone https://github.com/GeoGenetics/data-analysis-2024/reproducible-data-analysis.git
+git clone https://github.com/GeoGenetics/data-analysis-2024/tree/main/reproducible-data-analysis.git
 cd FunDatA
 ```
 
