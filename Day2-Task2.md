@@ -2,7 +2,7 @@
 
 ## Writing a More Complex Workflow
 
-> **Source**: https://github.com/genomewalker/FunDatA/tree/main/day2/task2  
+> **Source**: https://github.com/GeoGenetics/data-analysis-2024/reproducible-data-analysis/tree/main/day2/task2  
 > **Data**: The workflow downloads the necessary data  
 > **Environment**: snakemake
 
