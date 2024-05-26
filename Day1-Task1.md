@@ -2,7 +2,7 @@
 
 > **Source**: https://github.com/GeoGenetics/data-analysis-2024/tree/main/reproducible-data-analysis/day1/task1  
 > **Data**: https://github.com/GeoGenetics/data-analysis-2024/tree/main/reproducible-data-analysis/data/count  
-> **Environment**: fundata
+> **Environment**: day1
 
 This Bash script takes an input file as a command-line argument, counts the number of words and characters in the file, and outputs the results to the console. If the input file does not exist, is empty, or there is an error while counting the words and characters, the script displays an appropriate error message to the user. 
 
@@ -120,6 +120,18 @@ Finally, the script outputs the file name, word count, and character count to th
 printf 'File: %s; Word count: %s; Character count: %s\n' "${INPUT_FILE}" "${words}" "${characters}"
 ```
 
+First we will move into the folder where the script is located:
+
+```bash
+cd ~/course/wdir/data-analysis-2024/reproducible-data-analysis/day1/task1
+```
+
+and activate the conda environment:
+
+```bash
+conda activate day1
+```
+
 You can execute the script as follows:
 
 1. Set the script to be executable
@@ -128,7 +140,7 @@ You can execute the script as follows:
     ```
 2. Then do:
    ```bash
-   ./count.sh ../../data/example1.txt
+   ./count.sh ../../data/count/example1.txt
     ```
 
 
@@ -141,12 +153,19 @@ for file in ../../data/count/example*txt; do ./count.sh "${file}"; done
 ```
 This command will iterate over all the files in the `data` directory and execute the script for each file individually, passing the file path as an argument to the script. The script will process each file and output the results to the console.
 
-If we want to speed up the process, we can run it in parallel using [GNU parallel](https://www.gnu.org/software/parallel/) as follows:
+If we want to speed up the process, we can run it in parallel using [GNU parallel](https://www.gnu.org/software/parallel/). First let's install it in our environment:
 
 ```bash
-parallel -j 4 ./count.sh {} ::: ../../data/count/example*
+mamba install parallel
 ```
-Here we will run 4 parallel processes. 
+
+Then we can run the following command:
+
+
+```bash
+parallel -j 2 ./count.sh {} ::: ../../data/count/example*
+```
+Here we will run 2 parallel processes. 
 
 You can find many examples on how to use GNU parallel in this [tutorial](https://www.gnu.org/software/parallel/parallel_tutorial.html) 
 

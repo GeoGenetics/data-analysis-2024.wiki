@@ -2,7 +2,7 @@
 
 > **Source**: https://github.com/GeoGenetics/data-analysis-2024/tree/main/reproducible-data-analysis/day2/task1  
 > **Data**: https://github.com/GeoGenetics/data-analysis-2024/tree/main/reproducible-data-analysis/day2/task/data  
-> **Environment**: snakemake
+> **Environment**: day2
 
 
  A workflow in [Snakemake](https://snakemake.readthedocs.io/en/stable/) is defined using a Snakefile, which is a text file that contains a set of rules. Each rule describes a step in the workflow, along with its input files, output files, and the commands necessary to run that step.
@@ -24,13 +24,14 @@ In this example, we've defined a single rule called concat. This rule takes two 
 
 To run this workflow, let's follow this steps:
 
-1. Activate the `snakemake` environment
+1. Move to the folder and activate the `day2` environment
     ```bash
-    conda activate snakemake
+    cd ~/course/wdir/data-analysis-2024/reproducible-data-analysis/day2/task1
+    conda activate day2
     ```
 2. Create a folder in our `HOME` with the name `my_first_wf`
     ```bash
-    cd
+    cd ~/course/wdir
     mkdir -p my_first_wf
     cd my_first_wf
     ```
@@ -39,10 +40,19 @@ To run this workflow, let's follow this steps:
     echo "This is file1" > file1.txt
     echo "This is file2" > file2.txt
     ```
-4. Save the above code as a file called Snakefile
-   ```bash
-   code -r Snakefile
-   ```
+4. Save this code as a file called `Snakefile` in `~/course/wdir/my_first_wf`:
+   
+   ```yaml
+   rule concat:
+    input:
+        "file1.txt",
+        "file2.txt"
+    output:
+        "concatenated.txt"
+    shell:
+        "cat {input} > {output}"
+    ```
+
 5. Run the following command   
     ```bash
     snakemake -c 1
@@ -116,6 +126,7 @@ When you run this workflow, Snakemake will automatically determine the correct o
 To run this workflow with different input files or parameter values, you can specify them on the command line using the `--config` option. For example, to run the workflow with a different value for `parameter1`, you could run:
 
 ```bash
+cd ~/course/wdir/data-analysis-2024/reproducible-data-analysis/day2/task1
 snakemake -c 1 --config parameter1=10
 ```
 

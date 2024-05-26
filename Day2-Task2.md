@@ -213,5 +213,6 @@ At the end of the workflow, the output will be a set of PDF files representing h
 You can run it as follows:
 
 ```
+cd ~/course/wdir/data-analysis-2024/reproducible-data-analysis/day2/task2
 snakemake --configfile config.yaml --profile profile
 ```

@@ -80,6 +80,7 @@ Finally, the `shell` section provides the command to run the mapping and sorting
 To run the workflow, you can use the snakemake command with the -s option to specify the path to the Snakemake file:
 
 ```
+cd ~/course/wdir/data-analysis-2024/reproducible-data-analysis/day2/task3
 snakemake -s Snakefile --profile profile --configfile config.yaml 
 ```
 
@@ -134,5 +135,6 @@ We have also added the `log` section to specify the log files for each step. Thi
 We can run the workflow using the same command as before:
 
 ```
+cd ~/course/wdir/data-analysis-2024/reproducible-data-analysis/day2/task3
 snakemake -s Snakefile-wrapper --profile profile --configfile config.yaml 
 ```

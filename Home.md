@@ -12,6 +12,7 @@ Welcome to the wiki for **Reproducible** data analysis and workflows module of t
   - [Conda environments](Day-0#conda-environments)
 - Day 1
   - [Setting up the environment](Setting-up-the-environment)
+  - [Introduction to Git](Introduction-to-Git)
   - [Task 1](Day1-Task1): Writing a simple BASH script
   - [Task 2](Day1-Task2): Writing a More Complex BASH script
 - Day 2

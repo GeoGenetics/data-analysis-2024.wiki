@@ -2,7 +2,7 @@
 
 > **Source**: https://github.com/GeoGenetics/data-analysis-2024/tree/main/reproducible-data-analysis/day1/task2  
 > **Data**: https://github.com/GeoGenetics/data-analysis-2024/tree/main/reproducible-data-analysis/data/mapping  
-> **Environment**: fundata
+> **Environment**: day1
 
 
 This is a Bash script that takes command-line arguments, runs Bowtie2 to map reads, sorts the resulting BAM file with Samtools, and cleans up intermediate files. 
@@ -113,5 +113,6 @@ Are you comfortable with the concept of sorting a BAM file? Do you have any ques
 We can call this script as follows:
 
 ```
+cd ~/course/wdir/data-analysis-2024/reproducible-data-analysis/day1/task2
 ./mapping-and-sorting.sh -r ../../data/mapping/sample1.fq.gz -i ../../data/mapping/SRS121011 -t 2
 ```

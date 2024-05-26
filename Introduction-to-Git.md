@@ -216,14 +216,14 @@ This is just a brief introduction to Git, but it should be enough to get you sta
 Let's clone the course repository where we will find all the scripts, workflows and data.
 
 ```
-cd
-git clone https://github.com/GeoGenetics/data-analysis-2024/tree/main/reproducible-data-analysis.git
-cd FunDatA
+cd ~/course/wdir/
+git clone https://github.com/GeoGenetics/data-analysis-2024.git
+cd data-analysis-2024/reproducible-data-analysis
 ```
 
 The folder should have the following structure:
 ```
-FunDatA
+.
 ├── data
 │   ├── count
 │   │   ├── error.txt
@@ -291,3 +291,5 @@ FunDatA
 ├── LICENSE
 └── README.md
 ```
+
+> To install tree, run `mamba install tree`
