@@ -2,7 +2,7 @@
 
 > **Source**: https://github.com/GeoGenetics/data-analysis-2024/tree/main/reproducible-data-analysis/day2/task3  
 > **Data**: https://github.com/GeoGenetics/data-analysis-2024/tree/main/reproducible-data-analysis/data/mapping  
-> **Environment**: snakemake
+> **Environment**: day2
 
 This is a the Snakemake version of script we did in [Day1-Task2](Day1-Task2) that runs Bowtie2 to map reads, sorts the resulting BAM file with Samtools, and cleans up intermediate files. 
 

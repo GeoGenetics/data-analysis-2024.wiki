@@ -4,7 +4,7 @@
 
 > **Source**: https://github.com/GeoGenetics/data-analysis-2024/reproducible-data-analysis/tree/main/day2/task2  
 > **Data**: The workflow downloads the necessary data  
-> **Environment**: snakemake
+> **Environment**: day2
 
 This Snakemake workflow is designed to process a CSV file containing population data for cities around the world, and create a histogram of population sizes for each country. The workflow is broken down into several rules, each of which performs a specific task, such as downloading the data, selecting data for a specific country, plotting a histogram, and converting the plot to a PDF format.
 
