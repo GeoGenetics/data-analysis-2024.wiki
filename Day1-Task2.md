@@ -1,7 +1,7 @@
 ### A BASH script to map reads using Bowtie2
 
-> **Source**: https://github.com/GeoGenetics/data-analysis-2024/tree/main/reproducible-data-analysis/tree/main/day1/task2  
-> **Data**: https://github.com/GeoGenetics/data-analysis-2024/tree/main/reproducible-data-analysis/tree/main/data/mapping  
+> **Source**: https://github.com/GeoGenetics/data-analysis-2024/tree/main/reproducible-data-analysis/day1/task2  
+> **Data**: https://github.com/GeoGenetics/data-analysis-2024/tree/main/reproducible-data-analysis/data/mapping  
 > **Environment**: fundata
 
 
